@@ -1,16 +1,90 @@
-# React + Vite
+# Clerk Authentication React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple authentication system built with **React**, **Vite**, and **Clerk**.  
+This project demonstrates how to implement authentication, protected routes, and user management in a React application.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- User authentication with Clerk
+- Sign Up and Sign In pages
+- Protected dashboard route
+- User session management
+- Sign out functionality
+- Responsive UI using TailwindCSS
+- Client-side routing with React Router
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- Clerk Authentication
+- React Router
+- TailwindCSS
+
+---
+
+## 📂 Project Structure
+
+src<br>
+├── App.jsx<br>
+├── main.jsx<br>
+├── index.css<br>
+└── components
+
+### Key Files
+
+- **main.jsx** – Application entry point with ClerkProvider and Router
+- **App.jsx** – Handles routes and authentication logic
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/shemndarongugi/clerk-react-auth.git
+
+```
+
+---
+
+## In .env file
+
+VITE_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
+
+---
+
+## 🔐 Authentication Flow
+
+1. User visits the homepage
+
+2. User signs in or signs up using Clerk
+
+3. After authentication, the user is redirected to the dashboard
+
+4. The dashboard route is protected using a custom ProtectedRoute
+
+5. Signed-in users can log out using the Clerk UserButton
+
+---
+
+## Screenshots
+
+![alt text](image.png)<br>
+
+#### Sign-up Page
+
+![alt text](image-1.png)
+
+#### Sign-in Page
+
+![alt text](image-3.png)
+
+#### Dashboard
+
+![alt text](image-2.png)
