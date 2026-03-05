@@ -47,7 +47,7 @@ src<br>
 Clone the repository
 
 ```bash
-git clone https://github.com/shemndarongugi/clerk-react-auth.git
+https://github.com/SHEMNDARONGUGI/Clerk-Authentication-React-App.git
 
 ```
 
